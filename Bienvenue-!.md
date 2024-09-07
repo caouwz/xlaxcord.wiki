@@ -1,0 +1,1 @@
+Bienvenue sur le WiXlax, le Wiki Xlaxien pour vous aider !
